@@ -5,53 +5,53 @@
 ### Patch Changes
 
 - Updated dependencies
-  - @kksh/api@0.1.2
+  - legacy plugin API package
 
 ## 0.0.8
 
 ### Patch Changes
 
 - Updated dependencies
-  - @kksh/api@0.1.1
+  - legacy plugin API package
 
 ## 0.0.7
 
 ### Patch Changes
 
 - Updated dependencies
-  - @kksh/api@0.1.0
+  - legacy plugin API package
 
 ## 0.0.6
 
 ### Patch Changes
 
 - Updated dependencies
-  - @kksh/api@0.0.53
+  - legacy plugin API package
 
 ## 0.0.5
 
 ### Patch Changes
 
 - Updated dependencies
-  - @kksh/api@0.0.48
+  - legacy plugin API package
 
 ## 0.0.4
 
 ### Patch Changes
 
 - Updated dependencies
-  - @kksh/api@0.0.47
+  - legacy plugin API package
 
 ## 0.0.3
 
 ### Patch Changes
 
 - Updated dependencies
-  - @kksh/api@0.0.4
+  - legacy plugin API package
 
 ## 0.0.2
 
 ### Patch Changes
 
 - Updated dependencies [fba6a49]
-  - @kksh/svelte@0.0.2
+  - legacy Svelte UI package
